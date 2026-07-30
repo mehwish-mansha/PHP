@@ -22,6 +22,7 @@ if (isset($_GET["delId"])) {
 
   if ($delResult) {
     echo "Item deleted Successfully";
+    echo "<script>location.href='viewproducts.php'</script>";
   }
   else {
     echo "<script>alert('Item deletion Failed')</script>";
@@ -63,7 +64,8 @@ if (isset($_GET["delId"])) {
       <td><?php echo $value["prod_price"]?></td>
       <td><?php echo $value["prod_desc"]?></td>
       <td><?php echo $value["prod_reviews"]?></td>
-      <td><a href="viewproducts.php?delId=<?= $value["prod_id"]?>" class="btn btn-danger"> <i class="fa-solid fa-trash"></i> </a> </td>
+      <td><a href="viewproducts.php?delId=<?= $value["prod_id"]?>" class="btn btn-danger"> <i class="fa-solid fa-trash"></i> </a> 
+      <a href="updateProducts.php?upId=<?= $value["prod_id"]?>" class="btn btn-warning"> <i class="fa-solid fa-pen-to-square"></i> </a> </td>
     </tr>
     <?php }?>
   </tbody>

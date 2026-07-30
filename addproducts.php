@@ -29,12 +29,6 @@ if(isset($_POST["prodbtn"])) {
 }
 ?>
 
-
-
-
-
-
-
 <!doctype html>
 <html lang="en">
   <head>
