@@ -37,7 +37,7 @@ try {
         $result = mysqli_query($db,$updateQuery);
 
         if($result){
-            echo "Product Update Successfully!";
+            echo "Product Updated Successfully!";
             echo "<script>location.href='viewproducts.php'</script>";
         }
         else{
