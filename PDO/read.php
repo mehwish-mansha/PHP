@@ -93,6 +93,9 @@ try {
     <?php }?>
     </tbody>
     </table>
+   <div class="container text-center">
+     <a href="create.php">GO TO CREATE PAGE</a>
+   </div>
     </div>
 
 

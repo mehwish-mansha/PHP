@@ -4,7 +4,7 @@
 
 try {
     $connection = new PDO("mysql:host=localhost;dbname=2509g1", "root", "");
-    // echo "Database Connected Successfully";
+    echo "Database Connected Successfully";
     
 } catch (\Throwable $th) {
     throw $th;
